@@ -136,7 +136,7 @@ looking_for: Internships & open-source collaborations
 <div align="center">
 
 <a href="https://github.com/Dileesha001/github-dragon">
-  <img src="dragon/dragon.gif" width="100%" alt="Dileesha's GitHub activity dragon, redrawn every night" />
+  <img src="dragon/dragon.gif" width="384" alt="Dileesha's GitHub activity dragon, redrawn every night" />
 </a>
 
 </div>

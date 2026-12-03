@@ -21,8 +21,8 @@ jobs:
       - uses: Dileesha001/github-dragon@main
         with:
           body: obsidian
-          size: 768x256
-          scale: "1"
+          size: 256x256
+          scale: "3"
           output-dir: dragon
       - name: Commit the dragon if it changed
         shell: bash
