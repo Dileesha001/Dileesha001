@@ -57,6 +57,22 @@ looking_for: Internships & open-source collaborations
 
 ---
 
+## GitHub Campfire
+
+<div align="center">
+
+<a href="https://github.com/thimira20011/git-hearth">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./hearth/hearth-dark.gif" />
+    <source media="(prefers-color-scheme: light)" srcset="./hearth/hearth-light.gif" />
+    <img alt="GitHub RPG Campfire by git-hearth" src="./hearth/hearth-dark.gif" width="100%" />
+  </picture>
+</a>
+
+</div>
+
+---
+
 ## Tech Stack
 
 <div align="center">

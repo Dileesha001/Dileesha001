@@ -1,0 +1,33 @@
+name: Update GitHub Campfire
+
+on:
+  schedule:
+    - cron: "25 0 * * *" # Daily shortly after UTC midnight
+  workflow_dispatch:
+  push:
+    branches: ["main"]
+    paths:
+      - ".github/workflows/hearth.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: git-hearth
+  cancel-in-progress: true
+
+jobs:
+  hearth:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Generate and commit campfire
+        uses: thimira20011/git-hearth@v1.0.0
+        with:
+          username: ${{ github.repository_owner }}
+          github_token: ${{ github.token }}
+          theme: both
+          format: gif
+          output_dir: hearth
+          commit: 'true'
