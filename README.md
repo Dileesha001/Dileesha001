@@ -115,6 +115,18 @@ looking_for: Internships & open-source collaborations
 
 ---
 
+## GitHub Dragon
+
+<div align="center">
+
+<a href="https://github.com/Dileesha001/github-dragon">
+  <img src="dragon/dragon.gif" width="100%" alt="Dileesha's GitHub activity dragon, redrawn every night" />
+</a>
+
+</div>
+
+---
+
 ## Contribution Graph
 
 <div align="center">
