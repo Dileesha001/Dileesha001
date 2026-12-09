@@ -120,12 +120,12 @@ looking_for: Internships & open-source collaborations
 
 <div align="center">
 
-<img height="165em" src="https://github-readme-stats.vercel.app/api?username=dileesha001&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=6EE7F7&icon_color=6EE7F7&text_color=ffffff"/>
-<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=dileesha001&layout=compact&langs_count=8&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=6EE7F7&text_color=ffffff"/>
+<img width="68%" src="https://streak-stats.demolab.com/?user=dileesha001&theme=tokyonight&hide_border=true&background=0D1117&ring=6EE7F7&fire=6EE7F7&currStreakLabel=6EE7F7&sideLabels=ffffff&currStreakNum=ffffff&sideNums=ffffff&dates=8B949E&stroke=2E343B" alt="GitHub Streak"/>
 
 <br/>
 
-<img width="65%" src="https://nirzak-streak-stats.vercel.app/?user=dileesha001&theme=tokyonight&hide_border=true&background=0D1117&ring=6EE7F7&fire=F472B6&currStreakLabel=6EE7F7&sideLabels=6EE7F7&dates=ffffff"/>
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=dileesha001&theme=github_dark&bg_color=0D1117&title_color=6EE7F7&text_color=ffffff" alt="GitHub Stats"/>
+<img width="48%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=dileesha001&theme=github_dark&bg_color=0D1117&title_color=6EE7F7&text_color=ffffff" alt="Top Languages by Repo"/>
 
 </div>
 
